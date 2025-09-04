@@ -1,5 +1,5 @@
 const todoInput = document.getElementById('taskInput')
-const btn = document.getElementById('add-btn')
+const addBtn = document.getElementById('add-btn')
 const todoList = document.getElementById('todo-list')
 
 addBtn.addEventListener('click', () => {
@@ -8,11 +8,12 @@ const taskText = todoInput.ariaValueMax.trim();
 if (taskText !== ''){
     const newListItem = document.createElement('li')
     newListItem.textContent = taskText;
-    todoList.appendChild(newListItem)
+    todoList.appendChild(newListItem);
+    todoInput.value = '';
 }
 
 
 
 
-})
+});
 
